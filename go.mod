@@ -4,8 +4,8 @@ go 1.26.10
 
 require (
 	github.com/alicebob/miniredis/v2 v2.41.0
-	github.com/go-sql-driver/mysql v1.10.2
-	github.com/redis/go-redis/v9 v9.24.0
+	github.com/go-sql-driver/mysql v1.11.0
+	github.com/redis/go-redis/v9 v9.24.1
 	github.com/testcontainers/testcontainers-go v0.45.0
 	github.com/testcontainers/testcontainers-go/modules/mysql v0.45.0
 	golang.org/x/sync v0.25.0
@@ -32,7 +32,7 @@ require (
 	github.com/go-logr/stdr v1.2.2 // indirect
 	github.com/go-ole/go-ole v1.3.0 // indirect
 	github.com/google/uuid v1.6.0 // indirect
-	github.com/klauspost/compress v1.18.7 // indirect
+	github.com/klauspost/compress v1.19.2 // indirect
 	github.com/lufia/plan9stats v0.0.0-20260330125221-c963978e514e // indirect
 	github.com/magiconair/properties v1.18.12 // indirect
 	github.com/moby/docker-image-spec v1.3.1 // indirect
